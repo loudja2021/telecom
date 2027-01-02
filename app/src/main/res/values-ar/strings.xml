@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">جامع الأبراج</string>
+    <string name="menu_map">الخريطة</string>
+    <string name="menu_statistics">الإحصائيات</string>
+    <string name="menu_last_saved">آخر حفظ</string>
+    <string name="menu_export">تصدير</string>
+    <string name="menu_clear_all">مسح الكل</string>
+    <string name="menu_preferences">الإعدادات</string>
+    <string name="preferences_title">الإعدادات</string>
+    <string name="ok">موافق</string>
+    <string name="cancel">إلغاء</string>
+</resources>
