@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- عام -->
+    <string name="app_name">جامع الأبراج</string>
+    <string name="battery_optimizations_enabled">تحسين البطارية مفعّل</string>
+    <string name="ok">موافق</string>
+    <string name="cancel">إلغاء</string>
+    <string name="proceed">متابعة</string>
+    <string name="undefined">[غير معرف]</string>
+    <string name="disabled">[معطل]</string>
+    <string name="nothing">[لا شيء]</string>
+    <string name="system">[النظام]</string>
+    <string name="anonymous">[مجهول]</string>
+    <string name="s">[ث]</string>
+    <string name="zip">[zip]</string>
+    <string name="mb">[ميغابايت]</string>
+    <string name="auto_detect">[الكشف التلقائي]</string>
+
+    <!-- الشريط السفلي -->
+    <string name="menu_map">الخريطة</string>
+    <string name="menu_statistics">الإحصائيات</string>
+    <string name="menu_last_saved">آخر حفظ</string>
+
+    <!-- قائمة 3 نقاط -->
+    <string name="menu_export">تصدير</string>
+    <string name="menu_clear_all">مسح الكل</string>
+    <string name="menu_preferences">الإعدادات</string>
+    <string name="menu_network_type">نوع الشبكة</string>
+    <string name="menu_project_support">دعم المشروع</string>
+
+    <!-- رسائل منبثقة -->
+    <string name="select_storage_location">اختيار موقع التخزين</string>
+    <string name="select_storage_location_desc">اختر موقعًا لتخزين الملفات باستخدام منتقي المستندات.</string>
+    <string name="clear_all_data">مسح جميع البيانات</string>
+    <string name="clear_all_data_desc">هل أنت متأكد أنك تريد حذف جميع البيانات المخزنة محليًا نهائيًا؟</string>
+    <string name="unsafe_operation">عملية غير آمنة</string>
+    <string name="unsafe_operation_desc">هذا الخيار قد يؤدي إلى تعطيل إعدادات التطبيق وحدوث تعطل. في هذه الحالة يجب مسح بيانات التطبيق من إعدادات أندرويد. يجب عليك إغلاق التطبيق بالكامل وإعادة فتحه لرؤية التغييرات!\n\nتستخدمه على مسؤوليتك الخاصة!</string>
+
+    <!-- الإعدادات الرئيسية -->
+    <string name="preferences_title">الإعدادات</string>
+    <string name="pref_upload_title">الرفع</string>
+    <string name="pref_upload_summary">خيارات المساهمة في المشاريع.</string>
+    <string name="pref_display_title">العرض</string>
+    <string name="pref_display_summary">كل ما يتعلق بعرض البيانات، الثيم، الوحدات، إلخ.</string>
+    <string name="pref_general_title">عام</string>
+    <string name="pref_general_summary">خيارات عامة، تحديثات، إحصائيات، إلخ.</string>
+    <string name="pref_collector_title">الجامع</string>
+    <string name="pref_collector_summary">إعدادات جمع القياسات، معلمات GPS، إلخ.</string>
+    <string name="pref_export_title">التصدير</string>
+    <string name="pref_export_summary">إعدادات متعلقة بتصدير الملفات.</string>
+    <string name="pref_map_title">الخريطة</string>
+    <string name="pref_map_summary">إعدادات متعلقة بالخريطة.</string>
+    <string name="pref_advanced_title">متقدم</string>
+    <string name="pref_advanced_summary">خيارات ووظائف متقدمة.</string>
+    <string name="pref_information_title">معلومات</string>
+    <string name="pref_information_summary">معلومات عن التطبيق، الروابط، الاتصال، إلخ.</string>
+    <string name="pref_help_title">المساعدة</string>
+    <string name="pref_help_summary">مساعدة عامة، استخدام التطبيق، أفضل الممارسات، التكامل، إلخ.</string>
+
+    <!-- شاشة الرفع Upload -->
+    <string name="upload_title">الرفع</string>
+    <string name="settings_header">الإعدادات</string>
+    <string name="show_configurator_title">إظهار المُهيئ</string>
+    <string name="show_configurator_summary">سيستخدم الرفع الإعدادات أدناه.</string>
+    <string name="retry_upload_title">إعادة المحاولة إذا فشل الرفع</string>
+    <string name="retry_upload_summary">إذا فشل الرفع لأحد المشاريع، سيحتفظ التطبيق بالقياسات لمدة 30 يومًا كحد أقصى ويحاول رفعها مرة أخرى.</string>
+    <string name="open_cell_id_header">OpenCellID.org</string>
+    <string name="enable_ocid_upload_title">تفعيل رفع OCID</string>
+    <string name="enable_ocid_upload_summary">سيتم رفع القياسات إلى OpenCellID.org.</string>
+    <string name="personal_access_token_title">رمز الوصول الشخصي</string>
+    <string name="personal_access_token_summary">الرمز المطلوب لرفع القياسات الخاصة بك.\n[غير معرف]</string>
+    <string name="get_access_token_title">احصل على رمز الوصول الخاص بك</string>
+    <string name="get_access_token_summary">سجل مجانًا على موقع OpenCellID.org.</string>
+    <string name="beacon_db_header">BeaconDB</string>
+    <string name="enable_beacondb_upload_title">تفعيل رفع BeaconDB</string>
+    <string name="enable_beacondb_upload_summary">سيتم رفع القياسات إلى BeaconDB.</string>
+    <string name="use_custom_beacondb_title">استخدام خادم BeaconDB مخصص</string>
+    <string name="use_custom_beacondb_summary">سيتم رفع القياسات إلى خدمة BeaconDB متوافقة معرفة أدناه.</string>
+    <string name="custom_beacondb_address_title">عنوان خدمة BeaconDB المخصصة</string>
+    <string name="custom_beacondb_address_summary">أدخل عنوان الخادم المخصص بما في ذلك جميع المعلمات المطلوبة، مثل: \"https://example.com/geosubmit?optionalParameter=value\"</string>
+    <string name="t0stbrot_header">@t0stbrot.net</string>
+    <string name="enable_t0stbrot_upload_title">تفعيل الرفع إلى @t0stbrot.net</string>
+    <string name="enable_t0stbrot_upload_summary">سيتم رفع القياسات إلى @t0stbrot.net.</string>
+    <string name="contributor_name_title">اسم المساهم</string>
+    <string name="contributor_name_summary">اسم المساهم المستخدم لـ @t0stbrot.net.</string>
+    <string name="about_ocid_token_title">حول رمز وصول OpenCellID</string>
+    <string name="about_ocid_token_summary">معلومات حول رمز الوصول (مفتاح API) والتنسيق الصحيح.</string>
+    <string name="about_ocid_project_title">حول مشروع OpenCellID</string>
+    <string name="about_ocid_project_summary">معلومات حول مشروع OpenCellID.org.</string>
+    <string name="about_beacondb_title">حول BeaconDB</string>
+    <string name="about_beacondb_summary">معلومات حول BeaconDB.</string>
+    <string name="about_t0stbrot_title">حول @t0stbrot.net</string>
+    <string name="about_t0stbrot_summary">معلومات حول @t0stbrot.net.</string>
+
+    <!-- شاشة العرض Display -->
+    <string name="display_title">العرض</string>
+    <string name="use_imperial_units_title">استخدام الوحدات الإمبراطورية</string>
+    <string name="use_imperial_units_summary">سيتم عرض القيم باستخدام النظام المتري.</string>
+    <string name="theme_title">الثيم</string>
+    <string name="theme_summary">يحدد سمة ألوان التطبيق.</string>
+    <string name="keep_screen_on_title">إبقاء الشاشة مضاءة عند الظهور</string>
+    <string name="keep_screen_on_summary">سيتم التحكم في الشاشة بواسطة النظام عند عرض الشاشة الرئيسية للتطبيق.</string>
+    <string name="show_on_lock_screen_title">العرض على شاشة القفل</string>
+    <string name="show_on_lock_screen_summary">لن يتم عرض التطبيق فوق شاشة القفل.</string>
+    <string name="show_collector_status_title">إظهار شريط حالة الجامع</string>
+    <string name="show_collector_status_summary">سيتم إخفاء شريط حالة الجامع.</string>
+    <string name="notification_settings_title">إعدادات الإشعارات</string>
+    <string name="notification_settings_summary">فتح إعدادات إشعارات التطبيق.</string>
+    <string name="about_keep_screen_on_title">حول إبقاء الشاشة مضاءة عند الظهور</string>
+    <string name="about_keep_screen_on_summary">معلومات حول كيفية عمل هذا الخيار ومتى يتم استخدامه.</string>
+
+    <!-- شاشة عام General -->
+    <string name="general_title">عام</string>
+    <string name="auto_update_check_title">التحقق التلقائي من التحديثات</string>
+    <string name="auto_update_check_summary">سيخطرك التطبيق عند توفر إصدار جديد.</string>
+    <string name="change_storage_location_title">تغيير موقع التخزين</string>
+    <string name="change_storage_location_summary">تغيير الموقع الذي يتم فيه تخزين ملفات التطبيق.</string>
+
+    <!-- شاشة الجامع Collector -->
+    <string name="collector_title">الجامع</string>
+    <string name="collect_neighboring_cells_title">جمع الخلايا المجاورة</string>
+    <string name="collect_neighboring_cells_summary">سيتم جمع الخلايا المجاورة إذا كانت متاحة.</string>
+    <string name="notify_collected_measurements_title">الإشعار بالقياسات التي تم جمعها</string>
+    <string name="notify_collected_measurements_summary">تم تعطيل الإشعارات للتطبيقات الأخرى حول القياسات التي تم جمعها. مزيد من المعلومات أدناه.</string>
+    <string name="keep_screen_on_collecting_title">إبقاء الشاشة مضاءة أثناء الجمع</string>
+    <string name="keep_screen_on_collecting_summary">يحدد ما إذا كان سيتم إبقاء الشاشة مضاءة باستمرار أثناء جمع القياسات. التمكين سيقلل عمر البطارية بشكل كبير.</string>
+    <string name="start_collecting_startup_title">بدء الجمع عند التشغيل</string>
+    <string name="start_collecting_startup_summary">لن يبدأ التطبيق الجمع عند التشغيل.</string>
+    <string name="start_collecting_boot_title">بدء الجمع عند إقلاع الجهاز</string>
+    <string name="start_collecting_boot_summary">لن يبدأ التطبيق الجمع عند إقلاع الجهاز. يمكن تثبيت التطبيق في أي مكان. يجب منح إذن الموقع في الخلفية لاستخدام هذه الوظيفة، وإلا لن يتمكن التطبيق من جمع القياسات.</string>
+    <string name="low_battery_action_title">إجراء البطارية المنخفضة</string>
+    <string name="low_battery_action_summary">يحدد ما الذي سيحدث عندما ينخفض مستوى البطارية والجامع يعمل.</string>
+    <string name="throttle_collection_title">تحديد معدل الجمع</string>
+    <string name="throttle_collection_summary">يحدد الحد الأدنى للفاصل الزمني بين جمع القياسات. ضع القيمة 0 للتعطيل.</string>
+    <string name="about_neighboring_cells_title">حول الخلايا المجاورة</string>
+    <string name="about_neighboring_cells_summary">معلومات حول الخلايا المجاورة.</string>
+    <string name="about_notifying_collected_title">حول الإشعار بالقياسات التي تم جمعها</string>
+    <string name="about_notifying_collected_summary">معلومات حول إشعار التطبيقات الأخرى بالقياسات التي تم جمعها.</string>
+
+    <!-- شاشة الخريطة Map -->
+    <string name="map_title">الخريطة</string>
+    <string name="enable_map_title">تفعيل الخريطة</string>
+    <string name="enable_map_summary">ستكون علامة تبويب الخريطة مرئية.</string>
+    <string name="enforce_light_theme_title">فرض الثيم الفاتح</string>
+    <string name="enforce_light_theme_summary">سيتبع ثيم الخريطة إعدادات العرض.</string>
+    <string name="only_on_unmetered_title">فقط على الشبكات غير المحدودة</string>
+    <string name="only_on_unmetered_summary">سيتم تحديث الخريطة بغض النظر عن نوع اتصال الإنترنت.</string>
+    <string name="clustering_zoom_level_title">مستوى تكبير التجميع</string>
+    <string name="clustering_zoom_level_summary">أقصى مستوى تكبير للخريطة لا يتم فيه تجميع القياسات.</string>
+    <string name="map_cache_size_title">حجم ذاكرة الخريطة المؤقتة</string>
+    <string name="map_cache_size_summary">اضبط حجم ذاكرة الخريطة المؤقتة وفقًا للذاكرة الحرة المتاحة على جهازك.</string>
+    <string name="clear_cache_title">مسح الذاكرة المؤقتة</string>
+    <string name="clear_cache_summary">يمسح مجلد ذاكرة الخريطة المؤقتة لتحرير بعض المساحة.</string>
+
+    <!-- شاشة التصدير Export -->
+    <string name="export_title">التصدير</string>
+    <string name="compression_format_title">تنسيق الضغط</string>
+    <string name="compression_format_summary">يحدد تنسيق ضغط الملفات المصدرة.</string>
+
+    <!-- شاشة المتقدم Advanced -->
+    <string name="advanced_title">متقدم</string>
+    <string name="import_database_title">استيراد قاعدة البيانات</string>
+    <string name="import_database_summary">يستورد قاعدة البيانات الداخلية للتطبيق من ملف measurements.db الموجود في مجلد التخزين المحدد في الإعدادات.</string>
+    <string name="export_database_title">تصدير قاعدة البيانات</string>
+    <string name="export_database_summary">يصدر قاعدة البيانات الداخلية للتطبيق إلى ملف measurements.db في مجلد التخزين المحدد في الإعدادات.</string>
+    <string name="export_preferences_title">تصدير الإعدادات</string>
+    <string name="export_preferences_summary">يصدر الإعدادات الداخلية للتطبيق إلى ملف preferences.xml في مجلد التخزين المحدد في الإعدادات.</string>
+    <string name="import_preferences_title">استيراد الإعدادات</string>
+    <string name="import_preferences_summary">يستورد الإعدادات الداخلية للتطبيق من ملف preferences.xml الموجود في مجلد التخزين المحدد في الإعدادات.</string>
+    <string name="about_api_version_title">حول إصدار API للجامع</string>
+    <string name="about_api_version_summary">معلومات حول الاختلافات بين إصدارات API.</string>
+
+    <!-- شاشة المعلومات Information - جديد -->
+    <string name="information_title">معلومات</string>
+    <string name="about_title">حول</string>
+    <string name="about_summary">يعرض وصف التطبيق ومعلومات الإصدار.</string>
+    <string name="website_title">الموقع الإلكتروني</string>
+    <string name="website_summary">يفتح موقع المطور الذي يحتوي على الوصف وروابط متاجر التطبيقات للتنزيل.</string>
+    <string name="contact_developer_title">الاتصال بالمطور</string>
+    <string name="contact_developer_summary">إرسال بريد إلكتروني بمشاكلك وأسئلتك وأفكارك إلى المطور.</string>
+    <string name="project_support_title">دعم المشروع</string>
+    <string name="project_support_summary">قل شكرًا وأظهر دعمك للتطبيق.</string>
+    <string name="github_page_title">صفحة GitHub</string>
+    <string name="github_page_summary">يفتح صفحة GitHub حيث يمكنك العثور على الكود المصدري والمساهمة في التطبيق والإبلاغ عن المشكلات ومشاركة الأفكار.</string>
+    <string name="facebook_community_title">مجتمع Facebook</string>
+    <string name="facebook_community_summary">يفتح صفحة مجتمع Facebook حيث يمكنك العثور على معلومات مفيدة وروابط ونشر الأفكار وطرح الأسئلة.</string>
+    <string name="x_community_title">مجتمع X (تويتر)</string>
+    <string name="x_community_summary">يفتح صفحة مجتمع X حيث يمكنك العثور على معلومات مفيدة وروابط ونشر الأفكار وطرح الأسئلة.</string>
+    <string name="translate_title">ترجمة</string>
+    <string name="translate_summary">يفتح أداة عبر الإنترنت تسمح لك بالتعاون في ترجمة التطبيق.</string>
+    <string name="privacy_statement_title">بيان الخصوصية</string>
+    <string name="privacy_statement_summary">يعرض بيان خصوصية التطبيق.</string>
+    <string name="open_source_licenses_title">تراخيص المصدر المفتوح</string>
+    <string name="open_source_licenses_summary">يعرض معلومات حول تراخيص مكونات المصدر المفتوح المستخدمة.</string>
+
+    <!-- شاشة المساعدة Help - جديد -->
+    <string name="help_title">المساعدة</string>
+    <string name="introduction_title">مقدمة</string>
+    <string name="introduction_summary">يوضح كيفية استخدام التطبيق وكيف يعمل.</string>
+    <string name="best_practices_title">أفضل الممارسات</string>
+    <string name="best_practices_summary">يعرض الممارسات الجيدة لجمع قياسات قيمة.</string>
+    <string name="external_integration_title">التكامل الخارجي</string>
+    <string name="external_integration_summary">يعرض معلومات حول التكامل مع التطبيقات الخارجية مثل Tasker و Automate أو Llama.</string>
+
+</resources>
