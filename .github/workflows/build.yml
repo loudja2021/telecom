@@ -1,17 +1,16 @@
-name: Android CI Build
+name: Android CI Build F-Droid
 
 on:
   push:
     branches: [ "main" ]
-  pull_request:
-    branches: [ "main" ]
+  workflow_dispatch:  # باش تقدر تشغل يدوي
 
 jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
-    - name: Checkout code
+    - name: Checkout
       uses: actions/checkout@v4
 
     - name: Set up JDK 17
@@ -20,14 +19,14 @@ jobs:
         java-version: '17'
         distribution: 'temurin'
 
-    - name: Grant execute permission for gradlew
+    - name: Grant execute permission
       run: chmod +x gradlew
 
-    - name: Build Debug APK
-      run: ./gradlew assembleDevelopFdroidDebug
+    - name: Build APK F-Droid
+      run: ./gradlew assembleDevelopFdroidDebug  # <-- هذا هو المهم
 
     - name: Upload APK
       uses: actions/upload-artifact@v4
       with:
-        name: app-debug
-        path: app/build/outputs/apk/develop/fdroid/debug/app-debug.apk
+        name: app-fdroid-debug
+        path: app/build/outputs/apk/develop/fdroid/debug/*.apk
