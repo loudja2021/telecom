@@ -3,12 +3,10 @@
  * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
 
 ext.rotEnabled = false
-
 apply plugin: 'com.android.application'
 
 android {
     namespace 'info.zamojski.soft.towercollector'
-
     defaultConfig {
         applicationId "info.zamojski.soft.towercollector"
         minSdkVersion 24
@@ -16,13 +14,12 @@ android {
         compileSdk 37
         versionCode 3000235
         versionName "3.0.2"
-
         vectorDrawables.useSupportLibrary = true
-
         // Build
         buildConfigField "long", "BUILD_DATE_TIME", "${getLastGitCommitTimestamp()}"
         buildConfigField "int", "MIN_SDK_VERSION", "${minSdkVersion.apiLevel}"
     }
+    
     signingConfigs {
         official {
             keyAlias ''
@@ -37,6 +34,7 @@ android {
             keyPassword ''
         }
     }
+    
     flavorDimensions = ["environment", "market"]
     productFlavors {
         develop {
@@ -49,34 +47,29 @@ android {
         official {
             dimension "market"
             buildConfigField "String", "MARKET_NAME", '"Official"'
-
             def props = getCustomProperties("official")
             def signFile = file(props['sign_storeFile'])
             assert signFile.exists()
-
             signingConfigs.official.storeFile signFile
             signingConfigs.official.storePassword props['sign_storePassword']
             signingConfigs.official.keyAlias props['sign_keyAlias']
             signingConfigs.official.keyPassword props['sign_keyPassword']
-
             setBuildConfigFieldsFromProps(it, props)
         }
         fdroid {
             dimension "market"
             buildConfigField "String", "MARKET_NAME", '"F-Droid"'
-
             def props = getCustomProperties("fdroid")
             def signFile = file(props['sign_storeFile'])
             assert signFile.exists()
-
             signingConfigs.fdroid.storeFile signFile
             signingConfigs.fdroid.storePassword props['sign_storePassword']
             signingConfigs.fdroid.keyAlias props['sign_keyAlias']
             signingConfigs.fdroid.keyPassword props['sign_keyPassword']
-
             setBuildConfigFieldsFromProps(it, props)
         }
     }
+    
     buildTypes {
         debug {
             versionNameSuffix "-debug"
@@ -90,13 +83,16 @@ android {
             productFlavors.fdroid.signingConfig signingConfigs.fdroid
         }
     }
+    
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_1_8
         targetCompatibility JavaVersion.VERSION_1_8
     }
+    
     lint {
         disable 'MissingTranslation'
     }
+    
     buildFeatures {
         buildConfig true
     }
@@ -115,7 +111,7 @@ dependencies {
     implementation 'com.google.android.material:material:1.14.0'
     implementation 'androidx.work:work-runtime:2.12.0'
     implementation 'com.google.guava:guava:33.7.2-jre'
-    officialImplementation 'com.google.firebase:firebase-analytics:24.0.0'
+    officialImplementation 'com.google.firebase:firebase-analytics:24.0.0' // مهم: official فقط
     implementation 'org.greenrobot:eventbus:3.3.1'
     implementation "ch.acra:acra-http:$acraVersion"
     implementation "ch.acra:acra-dialog:$acraVersion"
@@ -222,9 +218,7 @@ long getLastGitCommitTimestamp() {
     }
 }
 
-apply plugin: 'com.google.gms.google-services'
-
-afterEvaluate {
-    tasks.matching { it.name.contains("GoogleServices") && !it.name.contains("Official") }*.enabled = false
-    println "Google Services plugin enabled for: " + tasks.matching { it.name.contains("GoogleServices") && it.enabled }*.name
+// التعديل المهم: فعل google-services فقط للـ official
+if (gradle.startParameter.taskNames.any { it.contains("Official") }) {
+    apply plugin: 'com.google.gms.google-services'
 }
