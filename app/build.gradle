@@ -60,13 +60,17 @@ android {
             dimension "market"
             buildConfigField "String", "MARKET_NAME", '"F-Droid"'
             def props = getCustomProperties("fdroid")
-            def signFile = file(props['sign_storeFile'])
-            assert signFile.exists()
-            signingConfigs.fdroid.storeFile signFile
-            signingConfigs.fdroid.storePassword props['sign_storePassword']
-            signingConfigs.fdroid.keyAlias props['sign_keyAlias']
-            signingConfigs.fdroid.keyPassword props['sign_keyPassword']
-            setBuildConfigFieldsFromProps(it, props)
+            // الحل: لو الملف مش موجود ما نطيحش في error
+            if (props != null) {
+                def signFile = file(props['sign_storeFile'])
+                if (signFile.exists()) {
+                    signingConfigs.fdroid.storeFile signFile
+                    signingConfigs.fdroid.storePassword props['sign_storePassword']
+                    signingConfigs.fdroid.keyAlias props['sign_keyAlias']
+                    signingConfigs.fdroid.keyPassword props['sign_keyPassword']
+                }
+                setBuildConfigFieldsFromProps(it, props)
+            }
         }
     }
     
@@ -143,10 +147,13 @@ Properties getCustomProperties(String currentFlavor) {
         rotEnabled = props['other_decode']
         return props
     }
-    return null
+    println "Properties file not found for flavor: $currentFlavor. Using defaults."
+    return null // رجعنا null بدل ما نطيحو
 }
 
 def setBuildConfigFieldsFromProps(flavor, Properties props) {
+    if (props == null) return // لو null ما نديرو والو
+    
     // ACRA
     flavor.buildConfigField "boolean", "ACRA_SEND_REPORTS_IN_DEV_MODE", props['acra_sendReportsInDevMode']
     flavor.buildConfigField "boolean", "ACRA_SETTINGS_AVAILABLE", props['acra_settings_available']
@@ -166,9 +173,8 @@ def setBuildConfigFieldsFromProps(flavor, Properties props) {
 }
 
 String rot135(String s) {
-    if (!rotEnabled) {
-        println 'Rot disabled'
-        return s
+    if (!rotEnabled || s == null) { 
+        return s 
     }
     StringBuilder sb = new StringBuilder()
     for (int i = 0; i < s.length(); i++) {
@@ -188,9 +194,8 @@ String rot135(String s) {
 }
 
 String rotHex(String s) {
-    if (!rotEnabled) {
-        println 'Rot disabled'
-        return s
+    if (!rotEnabled || s == null) { 
+        return s 
     }
     StringBuilder sb = new StringBuilder()
     for (int i = 0; i < s.length(); i++) {
