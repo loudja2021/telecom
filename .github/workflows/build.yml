@@ -14,8 +14,17 @@ jobs:
         java-version: '17'
         distribution: 'temurin'
     - run: chmod +x gradlew
-    - run: ./gradlew :app:assembleDevelopFdroidDebug
-    - uses: actions/upload-artifact@v4
+    
+    - name: Build APK
+      run: ./gradlew :app:assembleDevelopFdroidDebug
+    
+    - name: List APK files
+      run: find app/build/outputs -name "*.apk" # هذا باش نشوفو وين راه الـ apk
+    
+    - name: Upload APK Artifact
+      uses: actions/upload-artifact@v4
       with:
         name: Telecom-FDroid-Debug
-        path: app/build/outputs/apk/develop/fdroid/debug/*.apk
+        path: app/build/outputs/apk/**/*.apk  # <-- بدلنا المسار. يبحث في كل المجلدات
+        if-no-files-found: error
+        retention-days: 7
